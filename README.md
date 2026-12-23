@@ -1,2 +1,2 @@
 # PRANAS---Predictive-Realtime-AQI-and-Noxious-Assessment-system
-PRANAS is an AI-powered real-time air quality monitoring system using ESP32, Raspberry Pi, PM Nova 2.5, and DHT10, integrating CNN, BiLSTM, and LLM-based insights for AQI prediction, automated humidifier control, and smart recommendations.
+PRANAS is a real-time AQI and noxious gas monitoring system using PM Nova 2.5, DHT10, ESP32, and Raspberry Pi. It integrates CNN and BiLSTM models with edge computing and LLM-driven insights to predict air quality, automate humidifier control, and provide AI-based recommendations via a cloud-connected web platform.
